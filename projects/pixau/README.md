@@ -5,3 +5,6 @@
 
 - [Mac 上哪个软件能替代 Windows 画图？预览和 Pixau 怎么选？](articles/paint-for-mac/README.md)
 - [Paint for Mac: Preview or Pixau?](articles/paint-for-mac/README.en.md)
+
+- [Mac 怎么调整图片尺寸？](articles/resize-image-on-mac/README.md)
+- [How to Resize an Image on Mac](articles/resize-image-on-mac/README.en.md)
